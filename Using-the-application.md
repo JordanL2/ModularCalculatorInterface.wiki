@@ -6,6 +6,8 @@ Multiple statements can be entered. Enter / Return inserts a new line. See [Stat
 
 Ctrl+Z undoes input actions, Ctrl+Y redoes them.
 
+For details on syntax and features, see the [ModularCalculator wiki](https://github.com/JordanL2/ModularCalculator/wiki).
+
 ### Insert menu
 
 The Insert menu helps with quickly inserting constants, dates, operators, functions, units and user-defined functions. These menus help discover what constants etc are available.
