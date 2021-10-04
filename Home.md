@@ -2,9 +2,7 @@
 
 Statements to be executed are entered in the left-hand pane, labelled "Input".
 
-Multiple statements can be entered. Enter / Return inserts a new line. See [Statement syntax](https://github.com/JordanL2/ModularCalculator/wiki/Statement-syntax) for details on basic statement structure.
-
-Ctrl+Z undoes input actions, Ctrl+Y redoes them.
+Multiple statements can be entered. Enter / Return inserts a new line.
 
 For details on syntax and features, see the [ModularCalculator wiki](https://github.com/JordanL2/ModularCalculator/wiki).
 
